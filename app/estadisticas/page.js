@@ -16,6 +16,7 @@ export default function EstadisticasPage() {
           </p>
         </div>
 
+        <p className="mobile-table-hint">Desliza las tablas hacia los lados para ver todas las estadísticas.</p>
         <CampusStatsTabs />
       </div>
     </section>

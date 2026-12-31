@@ -676,3 +676,53 @@ tr:last-child td {
     min-width: 590px;
   }
 }
+
+/* Compact navigation and readable match cards on small screens. */
+.mobile-menu { display: none; }
+.mobile-table-hint { display: none; }
+.basketball-hero {
+  background: radial-gradient(circle at 84% 40%, rgba(243,197,21,.15), transparent 28rem),
+              linear-gradient(125deg, rgba(101,7,17,.24), transparent 65%);
+  border-bottom: 1px solid var(--line);
+  padding: 100px 0 85px;
+}
+.basketball-hero-content { max-width: 1120px; }
+.basketball-hero h1 { max-width: 900px; font-size: clamp(3rem, 7vw, 6rem); }
+.basketball-hero h1 span { color: var(--gold); }
+@media (max-width: 1100px) {
+  .navbar { min-height: 72px; padding: 8px 0; flex-direction: row; align-items: center; }
+  .navbar .desktop-nav { display: none; }
+  .brand img { width: 52px; height: 52px; }
+  .mobile-menu { display: block; }
+  .mobile-menu summary { display: flex; width: 48px; height: 48px; align-items: center; justify-content: center; flex-direction: column; gap: 5px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; list-style: none; }
+  .mobile-menu summary::-webkit-details-marker { display: none; }
+  .mobile-menu summary span { width: 21px; height: 2px; background: var(--text); }
+  .mobile-menu-panel { position: absolute; top: 100%; left: 0; right: 0; display: grid; gap: 2px; padding: 12px max(16px, calc((100vw - 1120px) / 2)) 20px; background: var(--bg-2); border-bottom: 1px solid var(--line); box-shadow: 0 20px 30px var(--shadow); max-height: calc(100dvh - 72px); overflow-y: auto; }
+  .mobile-menu-panel > a:not(.primary-btn) { display: block; padding: 12px; border-radius: 10px; font-weight: 700; }
+  .mobile-menu-panel > a:hover { color: var(--gold); }
+  .mobile-menu-panel > .primary-btn { margin-top: 6px; }
+  .mobile-menu-panel > .theme-toggle { margin-top: 6px; }
+}
+@media (max-width: 700px) {
+  .page-section { padding: 42px 0; }
+  .hero { padding: 42px 0 32px; }
+  .hero-grid { gap: 24px; }
+  .hero-card { padding: 12px; }
+  .hero-card img { max-width: 190px; }
+  h1 { font-size: clamp(2.5rem, 10vw, 4rem); line-height: 1; overflow-wrap: anywhere; }
+  h2 { font-size: clamp(1.7rem, 7vw, 2.3rem); }
+  .stats-row { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; margin-top: 0; }
+  .stat-box { padding: 16px; }
+  .campus-tabs { flex-wrap: wrap; gap: 8px; }
+  .campus-tab { width: auto; flex: 1 1 auto; padding: 12px 8px; }
+  .mobile-table-hint { display: block; font-size: .85rem; color: var(--muted); }
+  .table-wrap { -webkit-overflow-scrolling: touch; }
+  .compact-table { min-width: 0; }
+  .compact-table thead { display: none; }
+  .compact-table, .compact-table tbody, .compact-table tr, .compact-table td { display: block; width: 100%; }
+  .compact-table tr { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  .compact-table tr:last-child { border-bottom: 0; }
+  .compact-table td { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 5px 0; text-align: right; border: 0; overflow-wrap: anywhere; }
+  .compact-table td::before { content: attr(data-label); color: var(--muted); font-size: .75rem; font-weight: 700; text-align: left; }
+  .basketball-hero { padding: 64px 0 55px; }
+}

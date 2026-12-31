@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container footer-grid">
         <div>
           <h3>Spartans League</h3>
-          <p>Spartans League Fut 7</p>
+          <p>Fútbol y basketball</p>
         </div>
         <div>
           <h4>Contacto</h4>
@@ -17,6 +17,7 @@ export default function Footer() {
         </div>
         <div>
           <h4>Secciones</h4>
+          <Link href="/basketball">Basketball</Link>
           <Link href="/partidos">Partidos</Link>
           <Link href="/estadisticas">Estadísticas</Link>
           <Link href="/contacto">Contacto</Link>

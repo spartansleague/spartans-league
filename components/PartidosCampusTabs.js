@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { partidosPorJornada } from "@/data/leagueData";
 
-const ordenCampus = ["Campus Valle", "Campus Campestre", "Campus Montenova"];
+const ordenCampus = ["Campus Valle", "Campus Campestre", "Basketball"];
 
 function getJornadasPorCampus(nombreCampus) {
   return partidosPorJornada
@@ -36,6 +37,9 @@ export default function PartidosCampusTabs() {
         ))}
       </div>
 
+      {campusNombre === "Basketball" ? (
+        <div className="card highlight"><span className="badge">Basketball</span><h2>Partidos próximamente</h2><p>Los partidos y horarios se publicarán cuando estén confirmados. La liga se jugará los sábados por la mañana en Gym 1.</p><Link className="secondary-btn" href="/basketball">Conoce Basketball</Link></div>
+      ) : (<>
       <div className="campus-summary partidos-summary">
         <div>
           <span className="badge">{campusNombre}</span>
@@ -87,11 +91,11 @@ export default function PartidosCampusTabs() {
                   ) : (
                     jornada.juegos.map((juego, i) => (
                       <tr key={`${jornada.jornada}-${i}`}>
-                        <td>{juego.hora}</td>
-                        <td>{juego.local}</td>
-                        <td>{juego.visitante}</td>
-                        <td><strong>{juego.marcador}</strong></td>
-                        <td><span className="status compact-status">{juego.estado}</span></td>
+                        <td data-label="Hora">{juego.hora}</td>
+                        <td data-label="Local">{juego.local}</td>
+                        <td data-label="Visitante">{juego.visitante}</td>
+                        <td data-label="Marcador"><strong>{juego.marcador}</strong></td>
+                        <td data-label="Estado"><span className="status compact-status">{juego.estado}</span></td>
                       </tr>
                     ))
                   )}
@@ -101,6 +105,7 @@ export default function PartidosCampusTabs() {
           </section>
         ))}
       </div>
+      </>)}
     </div>
   );
 }
