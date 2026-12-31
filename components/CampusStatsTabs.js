@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { estadisticasPorCampus } from "@/data/leagueData";
 
 function numero(valor) {
@@ -25,7 +26,7 @@ function ordenarGoleadores(lista) {
 
 export default function CampusStatsTabs() {
   const [indice, setIndice] = useState(0);
-  const campus = estadisticasPorCampus[indice];
+  const campus = estadisticasPorCampus[indice] || estadisticasPorCampus[0];
   const tabla = ordenarTabla(campus.tablaPosiciones);
   const goleadores = ordenarGoleadores(campus.goleadores);
 
@@ -42,8 +43,12 @@ export default function CampusStatsTabs() {
             {item.campus}
           </button>
         ))}
+        <button type="button" className={`campus-tab ${indice === estadisticasPorCampus.length ? "active" : ""}`} onClick={() => setIndice(estadisticasPorCampus.length)}>Basketball</button>
       </div>
 
+      {indice === estadisticasPorCampus.length ? (
+        <div className="card highlight"><span className="badge">Basketball</span><h2>Estadísticas próximamente</h2><p>Publicaremos las posiciones y estadísticas cuando estén disponibles.</p><Link className="secondary-btn" href="/basketball">Conoce Basketball</Link></div>
+      ) : (<>
       <div className="campus-summary">
         <div>
           <span className="badge">{campus.campus}</span>
@@ -139,6 +144,7 @@ export default function CampusStatsTabs() {
           </table>
         </div>
       </div>
+      </>)}
     </div>
   );
 }
