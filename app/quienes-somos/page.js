@@ -43,6 +43,8 @@ export default function QuienesSomosPage() {
                 <h3>{sede.nombre}</h3>
                 <p>{sede.liga}</p>
                 <p>{sede.detalle}</p>
+                <p>{sede.direccion}</p>
+                <a className="secondary-btn" href={sede.mapa} target="_blank" rel="noreferrer">Ver ubicación en Google Maps</a>
               </div>
             ))}
           </div>
