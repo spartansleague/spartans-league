@@ -12,6 +12,7 @@ const links = [
   { href: "/basketball", label: "Basketball" },
   { href: "/partidos", label: "Partidos" },
   { href: "/estadisticas", label: "Estadísticas" },
+  { href: "/informacion", label: "Información y reglas" },
   { href: "/contacto", label: "Contacto" },
 ];
 
