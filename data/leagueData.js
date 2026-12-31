@@ -13,12 +13,16 @@ export const contact = {
 export const sedes = [
   {
     "nombre": "Euro Campus Valle",
+    "direccion": "Blvd. Díaz Ordaz 250 Oriente, Col. Santa María, Monterrey, N.L.",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Colegio+Euroamericano+Valle+Diaz+Ordaz+250+Monterrey",
     "estado": "Sede activa",
     "liga": "Spartans League Fut 7",
     "detalle": "Jornadas 1, 2 y 9 de 8:00 AM a 2:00 PM; jornadas 3 a 8 de 8:00 AM a 1:00 PM."
   },
   {
     "nombre": "Euro Campus Campestre",
+    "direccion": "Av. Alfonso Reyes 717, San Agustín Campestre, 66270 San Pedro Garza García, N.L.",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Euroamerican+Campestre+Alfonso+Reyes+717+San+Pedro+Garza+Garcia",
     "estado": "Sede activa",
     "liga": "Spartans League Fut 7",
     "detalle": "Jornadas 1 y 9 de 8:00 AM a 2:00 PM; jornadas 2 a 8 de 8:00 AM a 1:00 PM."

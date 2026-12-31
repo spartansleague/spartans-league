@@ -726,3 +726,30 @@ tr:last-child td {
   .compact-table td::before { content: attr(data-label); color: var(--muted); font-size: .75rem; font-weight: 700; text-align: left; }
   .basketball-hero { padding: 64px 0 55px; }
 }
+
+/* League information, payment schedule, and regulations */
+.league-info { scroll-margin-top: 90px; }
+.info-intro { padding-bottom: 24px; }
+.payment-card h3 { color: var(--gold); font-size: 2rem; }
+.payment-split { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 20px; }
+.payment-split div { border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+.payment-split strong, .payment-split span { display: block; }
+.payment-split span { color: var(--muted); margin-top: 6px; font-size: .9rem; }
+.rules-section { margin-top: 56px; }
+.rules-list { display: grid; gap: 10px; }
+.rules-accordion { border: 1px solid var(--line); border-radius: 18px; background: var(--card-gradient); }
+.rules-accordion summary { padding: 20px; cursor: pointer; font-size: 1.12rem; font-weight: 800; color: var(--text); }
+.rules-content { padding: 0 20px 12px; }
+.rules-content h3 { margin: 22px 0 10px; color: var(--gold); font-size: 1.05rem; }
+.rules-content p { color: var(--muted); line-height: 1.7; margin-bottom: 10px; }
+.rules-pending { margin-top: 20px; }
+@media (max-width: 700px) { .league-info { scroll-margin-top: 72px; } .rules-section { margin-top: 36px; } .payment-split { gap: 6px; } }
+@media (min-width: 1101px) {
+  .navbar { gap: 10px; }
+  .brand { gap: 8px; font-size: .78rem; white-space: nowrap; }
+  .brand img { width: 50px; height: 50px; }
+  .nav-links { gap: 10px; font-size: .8rem; }
+  .nav-actions { gap: 6px; }
+  .nav-actions .nav-youtube { display: none; }
+  .nav-cta { padding: 10px 12px; font-size: .8rem; white-space: nowrap; }
+}

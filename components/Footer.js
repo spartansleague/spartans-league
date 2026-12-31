@@ -20,6 +20,7 @@ export default function Footer() {
           <Link href="/basketball">Basketball</Link>
           <Link href="/partidos">Partidos</Link>
           <Link href="/estadisticas">Estadísticas</Link>
+          <Link href="/informacion">Información y reglas</Link>
           <Link href="/contacto">Contacto</Link>
         </div>
       </div>

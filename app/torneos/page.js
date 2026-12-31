@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { contact, equipos, equiposPorCampus, torneos } from "@/data/leagueData";
 
 export const metadata = {
@@ -26,6 +27,7 @@ export default function TorneosPage() {
               <p><strong>Sedes:</strong> {torneo.sedes}</p>
               <p><strong>Inicio:</strong> {torneo.inicio}</p>
               <div className="actions-row">
+                <Link className="secondary-btn" href="/informacion#futbol">Costos y reglamento</Link>
                 <a className="primary-btn" href={contact.whatsappLink} target="_blank" rel="noreferrer">
                   Inscribir equipo
                 </a>
