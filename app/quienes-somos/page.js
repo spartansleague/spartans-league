@@ -12,7 +12,7 @@ export default function QuienesSomosPage() {
           <p className="eyebrow">Quiénes somos</p>
           <h1>Spartans League</h1>
           <p className="lead">
-            Spartans League Fut 7 es una liga deportiva enfocada en organizar torneos, jornadas, resultados y estadísticas para equipos participantes.
+            Spartans League es una liga deportiva de fútbol y basketball enfocada en organizar torneos, jornadas, resultados y estadísticas para equipos participantes.
           </p>
         </div>
 
