@@ -18,7 +18,7 @@ export default function InformacionPage() {
       <div className="rules-section"><div className="section-head"><p className="eyebrow">Fútbol 7</p><h2>Reglamento</h2><p className="note">Abre cada sección para consultar las reglas.</p></div><div className="rules-list">{reglamentoFutbol.map((seccion)=><details className="rules-accordion" key={seccion.titulo}><summary>{seccion.titulo}</summary><div className="rules-content">{seccion.contenido.map((item,i)=>item.tipo === "subtitulo" ? <h3 key={i}>{item.texto}</h3> : <p key={i}>{item.texto}</p>)}</div></details>)}</div></div>
     </div></section>
     <section className="page-section league-info" id="basketball"><div className="container"><div className="section-head"><p className="eyebrow">Spartans League</p><h2>Basketball</h2><p className="lead">Una sede: Gym 1 en Colegio Euroamericano Valle.</p></div>
-      <div className="grid grid-3"><Pago total="$7,500" mitad="$3,750"/><Sede sede={sedes[0]} subtitulo="Gym 1 · Euro Valle"/><div className="card"><span className="badge">Jornadas</span><h3>Sábados</h3><p>De 8:00 a 13:00. Sin jornadas de descanso para los equipos.</p><p>La meta es contar con 12 equipos.</p></div></div>
+      <div className="grid grid-3"><Pago total="$7,500" mitad="$3,750"/><Sede sede={sedes[0]} subtitulo="Gym 1 · Euro Valle"/><div className="card"><span className="badge">Jornadas</span><h3>Sábados</h3><p>De 8:00 a 13:00. Sin jornadas de descanso para los equipos.</p></div></div>
       <div className="card rules-pending"><span className="badge">Reglamento</span><h3>Próximamente</h3><p>El reglamento de basketball se publicará cuando esté disponible.</p><Link className="secondary-btn" href="/basketball">Conoce Basketball</Link></div>
     </div></section>
   </>;
