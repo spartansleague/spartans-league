@@ -35,7 +35,7 @@ export default function HomePage() {
             <p className="eyebrow">Spartans League Fut 7</p>
             <h1>Spartans League</h1>
             <p className="lead">
-              Consulta partidos, resultados, tablas, goleadores, sedes y datos generales de la liga.
+              Vive el fútbol y el basketball con Spartans League. Consulta partidos, resultados, estadísticas y novedades.
             </p>
             <div className="hero-actions">
               <a className="primary-btn" href={contact.whatsappLink} target="_blank" rel="noreferrer">
@@ -98,6 +98,11 @@ export default function HomePage() {
               <span className="badge">Estadísticas</span>
               <h3>Tabla y goleo</h3>
               <p>Consulta posiciones y líderes de goleo por campus.</p>
+            </Link>
+            <Link className="card highlight" href="/basketball">
+              <span className="badge">Basketball</span>
+              <h3>Una nueva liga comienza</h3>
+              <p>Conoce nuestra liga de basketball: sábados por la mañana en Gym 1.</p>
             </Link>
             <Link className="card" href="/contacto">
               <span className="badge">Contacto</span>

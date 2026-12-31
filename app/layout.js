@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "spartansleague.com",
-  description: "Página oficial de Spartans League Fut 7.",
+  description: "Página oficial de Spartans League: fútbol y basketball.",
 };
 
 export default function RootLayout({ children }) {
