@@ -175,15 +175,7 @@ export const reglamentoFutbol = [
       },
       {
         "tipo": "subtitulo",
-        "texto": "4.2. Segundo Lugar:"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Al equipo subcampeón del torneo se le otorgará un trofeo que se quedará con el equipo, también se les prestará un letrero de “subcampeón” para que se tomen fotos."
-      },
-      {
-        "tipo": "subtitulo",
-        "texto": "4.3. Goleador:"
+        "texto": "4.2. Goleador:"
       },
       {
         "tipo": "texto",
@@ -191,7 +183,7 @@ export const reglamentoFutbol = [
       },
       {
         "tipo": "subtitulo",
-        "texto": "4.4. Mejor portero:"
+        "texto": "4.3. Mejor portero:"
       },
       {
         "tipo": "texto",
